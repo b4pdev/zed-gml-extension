@@ -1,0 +1,15 @@
+[package]
+name = "zed_gml"
+version = "0.3.1"
+edition = "2021"
+publish = false
+license = "MIT"
+authors = ["Billy Paredes <billy.alexander.paredes.aycho@gmail.com>"]
+description = "GML (GameMaker Language) support for Zed."
+
+[lib]
+path = "src/lib.rs"
+crate-type = ["cdylib"]
+
+[dependencies]
+zed_extension_api = "0.7.0"

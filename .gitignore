@@ -1,0 +1,11 @@
+/target/
+/grammars/
+/extension.wasm
+
+# Tree-sitter CLI artifacts inside the grammar folder
+/tree-sitter-gml/target/
+/tree-sitter-gml/build/
+/tree-sitter-gml/node_modules/
+/tree-sitter-gml/*.so
+/tree-sitter-gml/*.dylib
+/tree-sitter-gml/*.dll

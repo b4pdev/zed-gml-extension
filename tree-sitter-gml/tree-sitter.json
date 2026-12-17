@@ -1,0 +1,27 @@
+{
+  "grammars": [
+    {
+      "name": "gml",
+      "camelcase": "GML",
+      "scope": "source.gml",
+      "path": ".",
+      "file-types": [
+        "gml"
+      ]
+    }
+  ],
+  "metadata": {
+    "version": "0.1.0",
+    "license": "MIT",
+    "description": "Permissive GML grammar for syntax highlighting",
+    "authors": [
+      {
+        "name": "Billy Paredes",
+        "email": "billy.alexander.paredes.aycho@gmail.com"
+      }
+    ],
+    "links": {
+      "repository": "https://github.com/b4pdev/zed-gml-extension"
+    }
+  }
+}
