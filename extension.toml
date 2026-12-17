@@ -9,7 +9,7 @@ repository = "https://github.com/b4pdev/zed-gml-extension"
 [grammars.gml]
 repository = "https://github.com/b4pdev/zed-gml-extension"
 path = "tree-sitter-gml"
-rev = "__GRAMMAR_REV__"
+rev = "90cf1d916548bb257d95ad698696701c52eaf1ce"
 
 [language_servers.gml-language-server]
 name = "GML Language Server"
